@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: multimodal_rag
+Version: 0.0.1
+Summary: A multimodal RAG project
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: pymupdf
+Requires-Dist: google-generativeai
+Requires-Dist: chromadb
+Requires-Dist: python-dotenv
+Requires-Dist: pytest
+Requires-Dist: pytest-cov
+Requires-Dist: pydantic

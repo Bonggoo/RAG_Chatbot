@@ -1,0 +1,7 @@
+pymupdf
+google-generativeai
+chromadb
+python-dotenv
+pytest
+pytest-cov
+pydantic

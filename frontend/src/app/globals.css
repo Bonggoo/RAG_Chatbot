@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --sidebar: #ffffff;
+  --input: #ffffff;
+  --card: #f1f5f9;
+  --border: rgba(15, 23, 42, 0.08);
+  --accent: #3b82f6;
+  --accent-glow: rgba(59, 130, 246, 0.2);
+}
+
+.dark {
+  --background: #020617;
+  --foreground: #f8fafc;
+  --sidebar: #0f172a;
+  --input: #1e293b;
+  --card: #1e293b;
+  --border: rgba(248, 250, 252, 0.1);
+  --accent: #60a5fa;
+  --accent-glow: rgba(96, 165, 250, 0.3);
+}
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-sidebar: var(--sidebar);
+  --color-input-bg: var(--input);
+  --color-card-bg: var(--card);
+  --color-border-custom: var(--border);
+  --color-accent-primary: var(--accent);
+  --color-accent-glow: var(--accent-glow);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  font-family: var(--font-geist-sans), sans-serif;
+}
+
+/* 고급스러운 유리 효과 */
+.glass-effect {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* 버튼 글로우 효과 */
+.btn-glow:hover {
+  box-shadow: 0 0 15px var(--accent-glow);
+}
+
+/* 스크롤바 커스텀 */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: var(--border-custom);
+  border-radius: 10px;
+}
